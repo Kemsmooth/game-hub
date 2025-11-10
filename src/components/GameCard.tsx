@@ -1,9 +1,9 @@
-import { Game } from "@/hooks/useGames";
+import { Game } from "../hooks/useGames";
 import { Card, CardBody, Heading, HStack, Image, Text } from "@chakra-ui/react";
 import React from "react";
 import PlatformIconList from "./PlatformIconList";
 import CriticScore from "./CriticScore";
-import getCroppedImageUrl from "@/services/image-url";
+import getCroppedImageUrl from "../services/image-url";
 import Emoji from "./Emoji";
 
 interface Props {

@@ -1,5 +1,5 @@
-import { Platform } from "@/hooks/useGames";
-import usePlatfroms from "@/hooks/usePlatforms";
+import { Platform } from "../hooks/useGames";
+import usePlatfroms from "../hooks/usePlatforms";
 import { Button, Menu, MenuButton, MenuItem, MenuList } from "@chakra-ui/react";
 import { BsChevronDown } from "react-icons/bs";
 
